@@ -1,0 +1,208 @@
+[
+  {
+    "size": "small",
+    "stop_times": 335070,
+    "databases": {
+      "Redis": {
+        "ingest_s": 6.8,
+        "storage": {
+          "memory_mb": 44.8,
+          "keys": 15735
+        },
+        "queries": {
+          "stop": {
+            "mean_ms": 0.696,
+            "p50_ms": 0.66,
+            "p95_ms": 0.975,
+            "p99_ms": 1.307,
+            "ops_per_s_16_clients": 5821
+          },
+          "nearby": {
+            "mean_ms": 0.729,
+            "p50_ms": 0.709,
+            "p95_ms": 0.878,
+            "p99_ms": 1.214,
+            "ops_per_s_16_clients": 4738
+          },
+          "next_departures": {
+            "mean_ms": 0.727,
+            "p50_ms": 0.701,
+            "p95_ms": 0.954,
+            "p99_ms": 1.287,
+            "ops_per_s_16_clients": 4636
+          },
+          "trip_stops": {
+            "mean_ms": 0.921,
+            "p50_ms": 0.879,
+            "p95_ms": 1.225,
+            "p99_ms": 1.502,
+            "ops_per_s_16_clients": 2720
+          },
+          "direct_trip": {
+            "mean_ms": 1.613,
+            "p50_ms": 1.542,
+            "p95_ms": 1.994,
+            "p99_ms": 2.39,
+            "ops_per_s_16_clients": 1713
+          }
+        }
+      },
+      "MongoDB": {
+        "ingest_s": 4.7,
+        "storage": {
+          "data_mb": 30.3,
+          "storage_mb": 9.0,
+          "index_mb": 14.4,
+          "documents": 342937
+        },
+        "queries": {
+          "stop": {
+            "mean_ms": 1.044,
+            "p50_ms": 0.943,
+            "p95_ms": 1.708,
+            "p99_ms": 1.992,
+            "ops_per_s_16_clients": 3564
+          },
+          "nearby": {
+            "mean_ms": 1.334,
+            "p50_ms": 1.294,
+            "p95_ms": 1.645,
+            "p99_ms": 1.953,
+            "ops_per_s_16_clients": 3288
+          },
+          "next_departures": {
+            "mean_ms": 1.203,
+            "p50_ms": 1.131,
+            "p95_ms": 1.675,
+            "p99_ms": 2.269,
+            "ops_per_s_16_clients": 3283
+          },
+          "trip_stops": {
+            "mean_ms": 1.333,
+            "p50_ms": 1.295,
+            "p95_ms": 1.643,
+            "p99_ms": 1.97,
+            "ops_per_s_16_clients": 2698
+          },
+          "direct_trip": {
+            "mean_ms": 4.247,
+            "p50_ms": 3.903,
+            "p95_ms": 6.776,
+            "p99_ms": 8.097,
+            "ops_per_s_16_clients": 482
+          }
+        }
+      }
+    },
+    "same_answers": {
+      "stop": "300/300",
+      "nearby": "300/300",
+      "next_departures": "300/300",
+      "trip_stops": "300/300",
+      "direct_trip": "300/300"
+    }
+  },
+  {
+    "size": "large",
+    "stop_times": 2473546,
+    "databases": {
+      "Redis": {
+        "ingest_s": 101.3,
+        "storage": {
+          "memory_mb": 308.1,
+          "keys": 96777
+        },
+        "queries": {
+          "stop": {
+            "mean_ms": 0.665,
+            "p50_ms": 0.64,
+            "p95_ms": 0.816,
+            "p99_ms": 1.197,
+            "ops_per_s_16_clients": 5647
+          },
+          "nearby": {
+            "mean_ms": 0.741,
+            "p50_ms": 0.712,
+            "p95_ms": 0.941,
+            "p99_ms": 1.289,
+            "ops_per_s_16_clients": 4268
+          },
+          "next_departures": {
+            "mean_ms": 0.726,
+            "p50_ms": 0.699,
+            "p95_ms": 0.953,
+            "p99_ms": 1.243,
+            "ops_per_s_16_clients": 4497
+          },
+          "trip_stops": {
+            "mean_ms": 0.903,
+            "p50_ms": 0.878,
+            "p95_ms": 1.084,
+            "p99_ms": 1.55,
+            "ops_per_s_16_clients": 2643
+          },
+          "direct_trip": {
+            "mean_ms": 2.181,
+            "p50_ms": 2.105,
+            "p95_ms": 2.903,
+            "p99_ms": 3.571,
+            "ops_per_s_16_clients": 1054
+          }
+        }
+      },
+      "MongoDB": {
+        "ingest_s": 35.5,
+        "storage": {
+          "data_mb": 223.0,
+          "storage_mb": 57.3,
+          "index_mb": 106.9,
+          "documents": 2521934
+        },
+        "queries": {
+          "stop": {
+            "mean_ms": 0.989,
+            "p50_ms": 0.908,
+            "p95_ms": 1.448,
+            "p99_ms": 1.912,
+            "ops_per_s_16_clients": 3652
+          },
+          "nearby": {
+            "mean_ms": 1.21,
+            "p50_ms": 1.249,
+            "p95_ms": 1.813,
+            "p99_ms": 2.374,
+            "ops_per_s_16_clients": 3349
+          },
+          "next_departures": {
+            "mean_ms": 1.262,
+            "p50_ms": 1.171,
+            "p95_ms": 1.798,
+            "p99_ms": 2.435,
+            "ops_per_s_16_clients": 3375
+          },
+          "trip_stops": {
+            "mean_ms": 1.334,
+            "p50_ms": 1.294,
+            "p95_ms": 1.608,
+            "p99_ms": 1.989,
+            "ops_per_s_16_clients": 2945
+          },
+          "direct_trip": {
+            "mean_ms": 7.746,
+            "p50_ms": 7.646,
+            "p95_ms": 10.59,
+            "p99_ms": 12.437,
+            "ops_per_s_16_clients": 214
+          }
+        }
+      }
+    },
+    "same_answers": {
+      "stop": "300/300",
+      "nearby": "288/300",
+      "next_departures": "300/300",
+      "trip_stops": "300/300",
+      "direct_trip": "300/300"
+    }
+  }
+]
